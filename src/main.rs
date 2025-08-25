@@ -3,7 +3,7 @@ use std::{thread, time::Duration};
 use actix_web::{App, HttpResponse, HttpServer, get};
 use rppal::gpio::Gpio;
 
-// 上から4, 17, 27, 22
+// GPIO: 上から4, 17, 27, 22
 
 /// 電源ボタンを1回押す
 #[get("/api/power")]
